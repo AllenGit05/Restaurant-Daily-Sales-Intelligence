@@ -236,7 +236,7 @@
     {
       "parameters": {
         "operation": "sendDocument",
-        "chatId": "7922138272",
+        "chatId": "Your_telegram_ChatID",
         "binaryData": true,
         "additionalFields": {}
       },
