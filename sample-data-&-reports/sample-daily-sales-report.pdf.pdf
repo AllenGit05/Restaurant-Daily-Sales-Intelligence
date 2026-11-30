@@ -1,0 +1,158 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4215 >>
+stream
+1.000 1.000 1.000 rg
+0 0 595 842 re f
+0.090 0.169 0.302 rg
+0 746 595 96 re f
+0.686 0.780 0.910 rg
+BT /F2 10 Tf 38 805 Td (RESTAURANT MANAGEMENT) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 23 Tf 38 777 Td (DAILY SALES REPORT) Tj ET
+0.686 0.780 0.910 rg
+BT /F2 8 Tf 405 805 Td (REPORT DATE) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 12 Tf 405 780 Td (2026-11-29) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 13 Tf 38 727 Td (Sales Performance Overview) Tj ET
+0.408 0.467 0.553 rg
+BT /F1 9 Tf 38 710 Td (Daily revenue, product performance and weekly comparison) Tj ET
+0.949 0.961 0.980 rg
+38 605 164 83 re f
+0.184 0.396 0.655 rg
+38 605 4 83 re f
+0.408 0.467 0.553 rg
+BT /F2 8 Tf 52 664 Td (TOTAL REVENUE) Tj ET
+0.184 0.396 0.655 rg
+BT /F2 17 Tf 52 632 Td (Rs. 2,905) Tj ET
+0.949 0.961 0.980 rg
+215 605 164 83 re f
+0.094 0.525 0.357 rg
+215 605 4 83 re f
+0.408 0.467 0.553 rg
+BT /F2 8 Tf 229 664 Td (TOTAL ORDERS) Tj ET
+0.094 0.525 0.357 rg
+BT /F2 17 Tf 229 632 Td (10) Tj ET
+0.949 0.961 0.980 rg
+392 605 164 83 re f
+0.839 0.271 0.271 rg
+392 605 4 83 re f
+0.408 0.467 0.553 rg
+BT /F2 8 Tf 406 664 Td (WEEKLY CHANGE) Tj ET
+0.839 0.271 0.271 rg
+BT /F2 17 Tf 406 632 Td (-19.86%) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 11 Tf 38 574 Td (WEEK-ON-WEEK PERFORMANCE) Tj ET
+0.949 0.961 0.980 rg
+38 473 519 84 re f
+0.408 0.467 0.553 rg
+BT /F1 9 Tf 53 534 Td (Yesterday's Revenue) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 13 Tf 53 510 Td (Rs. 2,905) Tj ET
+0.408 0.467 0.553 rg
+BT /F1 9 Tf 225 534 Td (Previous Week Revenue) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 13 Tf 225 510 Td (Rs. 3,625) Tj ET
+0.408 0.467 0.553 rg
+BT /F2 8 Tf 405 534 Td (PERFORMANCE) Tj ET
+0.839 0.271 0.271 rg
+BT /F2 11 Tf 405 510 Td (Decreased) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 8 Tf 53 490 Td (Revenue decreased by 19.86% compared to Rs. 3,625 on the same day last week \(2026-11-22\).) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 11 Tf 38 444 Td (TOP 3 BEST-SELLING ITEMS) Tj ET
+1.000 1.000 1.000 rg
+0.863 0.890 0.925 RG
+38 304 519 124 re B
+0.090 0.169 0.302 rg
+38 403 519 25 re f
+1.000 1.000 1.000 rg
+BT /F2 8 Tf 53 412 Td (ITEM NAME) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 8 Tf 410 412 Td (QUANTITY SOLD) Tj ET
+0.949 0.961 0.980 rg
+39 366 517 29 re f
+0.125 0.169 0.235 rg
+BT /F2 10 Tf 53 376 Td (1. Paneer Tikka) Tj ET
+0.184 0.396 0.655 rg
+BT /F2 10 Tf 435 376 Td (4) Tj ET
+0.125 0.169 0.235 rg
+BT /F2 10 Tf 53 344 Td (2. Veg Fried Rice) Tj ET
+0.184 0.396 0.655 rg
+BT /F2 10 Tf 435 344 Td (4) Tj ET
+0.949 0.961 0.980 rg
+39 302 517 29 re f
+0.125 0.169 0.235 rg
+BT /F2 10 Tf 53 312 Td (3. Chocolate Brownie) Tj ET
+0.184 0.396 0.655 rg
+BT /F2 10 Tf 435 312 Td (3) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 11 Tf 38 277 Td (DAILY SALES SUMMARY) Tj ET
+0.949 0.961 0.980 rg
+38 177 519 84 re f
+0.125 0.169 0.235 rg
+BT /F1 9 Tf 53 239 Td (On 2026-11-29, the restaurant generated a total revenue of Rs. 2,905 across 10 orders with a) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 9 Tf 53 225 Td (total quantity of 21 items sold. Paneer Tikka, Veg Fried Rice, and Chocolate Brownie emerged as) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 9 Tf 53 211 Td (the top-selling items by quantity. Compared to the same day last week \(Rs. 3,625\), revenue) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 9 Tf 53 197 Td (decreased by 19.86%.) Tj ET
+0.090 0.169 0.302 rg
+BT /F2 11 Tf 38 151 Td (PERFORMANCE ALERTS) Tj ET
+0.949 0.961 0.980 rg
+38 95 519 34 re f
+0.839 0.271 0.271 rg
+38 95 4 34 re f
+0.125 0.169 0.235 rg
+BT /F2 9 Tf 52 115 Td (Revenue Drop > 15%) Tj ET
+0.839 0.271 0.271 rg
+BT /F2 7 Tf 455 115 Td (CRITICAL) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 7 Tf 52 103 Td (Revenue dropped by 19.86% compared to the same day last week \(Rs. 2,905 vs Rs. 3,625\), exceeding the 15%) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 7 Tf 52 94 Td (threshold for significant concern.) Tj ET
+0.918 0.941 0.973 rg
+38 35 519 43 re f
+0.184 0.396 0.655 rg
+BT /F2 8 Tf 51 63 Td (MANAGEMENT RECOMMENDATION) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 7 Tf 51 49 Td (Review pricing strategies and promotional offers for slow-moving items to bridge the gap compared to last) Tj ET
+0.125 0.169 0.235 rg
+BT /F1 7 Tf 51 40 Td (week's revenue performance.) Tj ET
+0.408 0.467 0.553 rg
+BT /F2 7 Tf 38 16 Td (CONFIDENTIAL - INTERNAL MANAGEMENT REPORT) Tj ET
+0.408 0.467 0.553 rg
+BT /F1 7 Tf 420 16 Td (Currency: INR) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4662
+%%EOF
