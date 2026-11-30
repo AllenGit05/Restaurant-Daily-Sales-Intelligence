@@ -34,7 +34,7 @@ It also incorporates AI-assisted error monitoring to analyse failed workflow exe
 | 🏆 Top-Selling Products | Identifies the three best-selling items by quantity. |
 | 📈 Weekly Comparison | Calculates revenue changes compared with the same weekday last week. |
 | 🤖 AI Sales Analysis | Uses Google Gemini to generate summaries and management recommendations. |
-| 🚨 Performance Monitoring | Identifies significant revenue changes and unusual sales patterns. |
+| 🚨 Performance Monitoring | Identifies revenue changes and sales performance indicators. |
 | 📄 PDF Report Generation | Creates a formatted daily sales report for management. |
 | 📲 Telegram Delivery | Automatically sends the generated PDF report through Telegram. |
 | 📋 KPI Tracking | Appends daily performance metrics to Google Sheets. |
@@ -46,21 +46,21 @@ It also incorporates AI-assisted error monitoring to analyse failed workflow exe
 
 ### Restaurant Intelligence & Automation Workflow
 
-The n8n canvas brings together the daily sales reporting and AI-assisted error-monitoring processes.
+The n8n workflow brings together the daily sales reporting and AI-assisted error-monitoring processes.
 
 **Daily Sales Intelligence**
 - Retrieves and processes sales data.
 - Calculates business KPIs and weekly performance.
 - Generates AI-powered management insights.
 - Creates and delivers PDF reports through Telegram.
-- Updates daily KPI records.
+- Updates daily KPI records in Google Sheets.
 
 **AI Error Monitoring**
 - Captures failed workflow executions.
 - Analyses execution details using Google Gemini.
 - Classifies incidents by severity.
 - Generates recommended corrective and preventive actions.
-- Records incidents in Google Sheets.
+- Records incidents and AI analysis in Google Sheets.
 - Sends HTML incident reports through Gmail.
 
 <p align="center">
@@ -79,17 +79,7 @@ The sales automation calculates and tracks:
 - Revenue percentage change
 - Weekly performance status
 
-### Performance Detection Rules
-
-| Revenue Change | Interpretation |
-|---|---|
-| Greater than +20% | Positive growth |
-| Between -15% and +20% | Generally normal performance |
-| Below -15% | Significant performance concern |
-| No sales records | Immediate performance flag |
-| Missing comparison data | Comparison marked unavailable |
-
-These thresholds provide consistent indicators for evaluating daily restaurant performance.
+These metrics provide a structured overview of daily restaurant performance and help management compare sales against the corresponding weekday of the previous week.
 
 ## 🚨 AI Error Monitoring & Incident Management
 
@@ -116,11 +106,11 @@ The incident log maintains a structured record of workflow failures, AI diagnosi
 |---|---|
 | Incident Details | Timestamp, Workflow Name, Workflow ID, Execution ID, Execution Mode, Execution URL, Failed Node |
 | Technical Evidence | Error Message, Stack Trace |
-| AI Diagnosis | Severity, Failure Category, Incident Summary, Probable Root Cause, Confidence Score |
+| AI Diagnosis | Severity, Failure Category, Incident Summary, Root Cause, Confidence Score |
 | Recommendations | Recommended Actions, Preventive Recommendations |
 | Review Tracking | Human Review Required, Missing Information |
 | Email Tracking | Gmail Status, Email Recipient |
-| Resolution Tracking | Resolution Status, Resolution Notes, Resolved At |
+| Resolution Tracking | Resolution Status |
 
 The incident log provides a centralized record for reviewing failures, tracking corrective actions, and monitoring incident resolution.
 
@@ -139,17 +129,17 @@ The incident log provides a centralized record for reviewing failures, tracking 
 ## 📁 Repository Structure
 
 ```text
-restaurant-sales-automation/
+Restaurant-Daily-Sales-Intelligence/
 │
 ├── workflows/
-│   └── restaurant-sales-intelligence-automation.json
+│   └── Restaurant Daily Sales Intelligence & Reporting Automation 💻.json
 │
 ├── screenshots/
 │   └── workflow-overview.png
 │
 ├── sample-data-&-reports/
 │   ├── restaurant_sales_sample_data.xlsx
-│   └── daily-sales-report.pdf
+│   └── sample-daily-sales-report.pdf.pdf
 │
 └── README.md
 ```
@@ -161,7 +151,7 @@ Explore the sample files included in the repository:
 | File | Description |
 |---|---|
 | [Restaurant Sales Sample Data](sample-data-%26-reports/restaurant_sales_sample_data.xlsx) | Excel dataset used for sales analysis and KPI calculations. |
-| [Daily Sales Report](sample-data-%26-reports/daily-sales-report.pdf) | Generated PDF report containing sales performance and AI-powered insights. |
+| [Sample Daily Sales Report](sample-data-%26-reports/sample-daily-sales-report.pdf.pdf) | Generated PDF report containing sales performance and AI-powered insights. |
 
 ## ⚙️ Setup & Installation
 
@@ -178,9 +168,9 @@ Before importing the workflow, make sure you have:
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/AllenGit05/restaurant-sales-automation.git
+git clone https://github.com/AllenGit05/Restaurant-Daily-Sales-Intelligence.git
 
-cd restaurant-sales-automation
+cd Restaurant-Daily-Sales-Intelligence
 ```
 
 ### Step 2 — Import the Workflow
@@ -188,7 +178,7 @@ cd restaurant-sales-automation
 1. Open your n8n instance.
 2. Navigate to **Workflows**.
 3. Select **Import from File**.
-4. Choose the workflow JSON file.
+4. Choose the workflow JSON file from the `workflows` folder.
 5. Save the imported workflow.
 
 ### Step 3 — Configure Credentials
@@ -219,23 +209,34 @@ Source data used for daily sales calculations and analysis.
 
 Stores calculated daily sales metrics and weekly performance comparisons.
 
-| Report Date | Total Revenue | Total Sales Records | Total Quantity Sold | Top Item | Top Item Quantity | Revenue Change | Previous Week Revenue | Performance |
-|---|---:|---:|---:|---|---:|---:|---:|---|
-| | | | | | | | | |
+Use the column names expected by the workflow:
+
+- Report Date
+- Total Revenue (₹)
+- Total Orders / Records
+- Total Quantity Sold
+- Top Item
+- Top Item Quantity
+- Revenue Change vs Same Day Last Week (%)
+- Previous Week Revenue (₹)
+- Performance
 
 **3. Error Log**
 
-Stores workflow execution failures, AI-generated diagnoses, recommended actions, email tracking, and incident resolution details.
+Stores workflow execution failures, AI-generated diagnoses, recommended actions, email tracking, and incident details.
 
 The Error Log worksheet contains fields covering:
 
-- Incident and execution details
-- Technical evidence and error messages
-- AI diagnosis and severity classification
-- Recommended corrective and preventive actions
-- Human review and missing information
-- Gmail notification status
-- Incident resolution tracking
+- Timestamp, Workflow Name, Workflow ID and Execution ID
+- Execution Mode, Execution URL and Failed Node
+- Error Message and Stack Trace
+- Resolution Status and Email Recipient
+- Severity and Failure Category
+- Incident Summary and Root Cause
+- Confidence Score and Recommended Actions
+- Preventive Recommendations
+- Human Review Required and Missing Information
+- Gmail Status
 
 All three worksheets are maintained within the same Google Sheets spreadsheet and accessed by the corresponding n8n nodes.
 
@@ -256,13 +257,14 @@ Ensure the worksheet names, column names, and spreadsheet mappings match the wor
 
 ### Step 6 — Test the Automation
 
-1. Execute the workflow manually.
+1. Execute the daily sales workflow manually.
 2. Verify that sales records are retrieved correctly.
 3. Check the calculated business metrics.
 4. Verify the AI-generated sales analysis.
 5. Confirm that the PDF arrives through Telegram.
 6. Check that the Daily KPIs sheet receives a new row.
-7. Verify incident logging and Gmail notifications using a test execution failure.
+7. Test error detection using a failed workflow execution.
+8. Verify incident logging, AI diagnosis, and Gmail notifications.
 
 ### Step 7 — Activate Automation
 
@@ -277,6 +279,7 @@ Before publishing or sharing this repository:
 - Remove API keys and access tokens.
 - Never publish Telegram bot tokens.
 - Remove private chat IDs and email addresses.
+- Replace embedded spreadsheet identifiers with your own configuration.
 - Review exported workflow JSON for sensitive configuration.
 - Do not commit `.env` files or credentials.
 - Use n8n's credential manager for authentication.
