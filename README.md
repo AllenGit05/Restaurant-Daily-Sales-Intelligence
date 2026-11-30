@@ -53,7 +53,7 @@ The n8n canvas brings together the daily sales reporting and AI-assisted error-m
 - Calculates business KPIs and weekly performance.
 - Generates AI-powered management insights.
 - Creates and delivers PDF reports through Telegram.
-- Updates the daily KPI records.
+- Updates daily KPI records.
 
 **AI Error Monitoring**
 - Captures failed workflow executions.
@@ -147,31 +147,21 @@ restaurant-sales-automation/
 ├── screenshots/
 │   └── workflow-overview.png
 │
-├── sample-data/
-│
-├── sample-reports/
+├── sample-data-&-reports/
+│   ├── restaurant_sales_sample_data.xlsx
 │   └── daily-sales-report.pdf
-│
-├── LICENSE
 │
 └── README.md
 ```
 
-## 📄 Sample PDF Report
+## 📄 Sample Files
 
-The generated PDF report provides restaurant management with a structured overview of daily performance.
+Explore the sample files included in the repository:
 
-It includes:
-
-- Daily revenue overview
-- Total sales record count
-- Weekly revenue comparison
-- Top three best-selling products
-- AI-generated daily sales summary
-- Performance alerts
-- Management recommendations
-
-**[View Sample Daily Sales Report](sample-reports/)**
+| File | Description |
+|---|---|
+| [Restaurant Sales Sample Data](sample-data-%26-reports/restaurant_sales_sample_data.xlsx) | Excel dataset used for sales analysis and KPI calculations. |
+| [Daily Sales Report](sample-data-%26-reports/daily-sales-report.pdf) | Generated PDF report containing sales performance and AI-powered insights. |
 
 ## ⚙️ Setup & Installation
 
@@ -188,7 +178,7 @@ Before importing the workflow, make sure you have:
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/restaurant-sales-automation.git
+git clone https://github.com/AllenGit05/restaurant-sales-automation.git
 
 cd restaurant-sales-automation
 ```
@@ -214,26 +204,42 @@ Configure the credentials in your own n8n instance before executing the automati
 
 ### Step 4 — Configure Google Sheets
 
-Prepare the required Google Sheets tabs.
+Prepare **one Google Sheets spreadsheet** containing the following three worksheets:
 
-**Sales Data**
+**1. Sales Data**
+
+Source data used for daily sales calculations and analysis.
 
 | Date | Item | Category | Quantity | Price |
 |---|---|---|---:|---:|
 | 2026-11-01 | Burger | Main Course | 2 | 150 |
 | 2026-11-01 | Coffee | Beverage | 1 | 80 |
 
-**Daily KPIs**
+**2. Daily KPIs**
+
+Stores calculated daily sales metrics and weekly performance comparisons.
 
 | Report Date | Total Revenue | Total Sales Records | Total Quantity Sold | Top Item | Top Item Quantity | Revenue Change | Previous Week Revenue | Performance |
 |---|---:|---:|---:|---|---:|---:|---:|---|
 | | | | | | | | | |
 
-**Error Log**
+**3. Error Log**
 
-Create an `Error Log` sheet with the incident-tracking columns described in the AI Error Monitoring section.
+Stores workflow execution failures, AI-generated diagnoses, recommended actions, email tracking, and incident resolution details.
 
-Ensure the column names match the Google Sheets node mappings.
+The Error Log worksheet contains fields covering:
+
+- Incident and execution details
+- Technical evidence and error messages
+- AI diagnosis and severity classification
+- Recommended corrective and preventive actions
+- Human review and missing information
+- Gmail notification status
+- Incident resolution tracking
+
+All three worksheets are maintained within the same Google Sheets spreadsheet and accessed by the corresponding n8n nodes.
+
+Ensure the worksheet names, column names, and spreadsheet mappings match the workflow configuration.
 
 ### Step 5 — Configure Telegram & Gmail
 
@@ -304,12 +310,6 @@ Potential enhancements include:
   &nbsp; • &nbsp;
   <a href="https://linkedin.com/in/allensamaji">LinkedIn</a>
 </p>
-
----
-
-## 📜 License
-
-This project is available under the **MIT License**. You may use, modify, and distribute it in accordance with the license terms.
 
 ---
 
