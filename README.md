@@ -1,2 +1,320 @@
-# restaurant-daily-sales-intelligence
-An AI-powered n8n automation that analyses daily restaurant sales, tracks KPIs, detects performance anomalies, generates PDF management reports, delivers reports via Telegram, and monitors workflow failures using Google Gemini.
+# 🍽️ Restaurant Daily Sales Intelligence & Reporting Automation
+
+<p align="center">
+  <strong>AI-powered restaurant sales analysis, automated reporting, and workflow monitoring using n8n.</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Automation-n8n-orange?style=flat-square&logo=n8n" />
+  <img src="https://img.shields.io/badge/AI-Google%20Gemini-4285F4?style=flat-square&logo=googlegemini" />
+  <img src="https://img.shields.io/badge/Data-Google%20Sheets-34A853?style=flat-square&logo=googlesheets" />
+  <img src="https://img.shields.io/badge/Reports-PDF-red?style=flat-square&logo=adobeacrobatreader" />
+  <img src="https://img.shields.io/badge/Notifications-Telegram-26A5E4?style=flat-square&logo=telegram" />
+</p>
+
+---
+
+## 📌 Overview
+
+**Restaurant Daily Sales Intelligence & Reporting Automation** is an n8n-based automation project designed to streamline restaurant sales analysis, business reporting, and workflow reliability monitoring.
+
+It retrieves sales records from Google Sheets, calculates key business metrics, compares performance against the same weekday of the previous week, and uses Google Gemini AI to generate actionable management insights.
+
+The automation generates a PDF sales report, delivers it through Telegram, and updates a Google Sheets KPI dashboard.
+
+It also incorporates AI-assisted error monitoring to analyse failed workflow executions, identify probable root causes, recommend corrective actions, maintain incident records, and send structured HTML incident reports through Gmail.
+
+## ✨ Key Features
+
+| Feature | Description |
+|---|---|
+| 📊 Automated Data Retrieval | Fetches yesterday's sales and the corresponding day from the previous week. |
+| 💰 Revenue Calculation | Calculates total daily revenue using quantity and unit price. |
+| 📦 Quantity Analysis | Calculates the total quantity of items sold. |
+| 🏆 Top-Selling Products | Identifies the three best-selling items by quantity. |
+| 📈 Weekly Comparison | Calculates revenue changes compared with the same weekday last week. |
+| 🤖 AI Sales Analysis | Uses Google Gemini to generate summaries and management recommendations. |
+| 🚨 Performance Monitoring | Identifies significant revenue changes and unusual sales patterns. |
+| 📄 PDF Report Generation | Creates a formatted daily sales report for management. |
+| 📲 Telegram Delivery | Automatically sends the generated PDF report through Telegram. |
+| 📋 KPI Tracking | Appends daily performance metrics to Google Sheets. |
+| 🛠️ AI Error Diagnosis | Analyses failed executions and identifies probable root causes. |
+| 📑 Incident Logging | Records technical evidence, AI analysis, and incident status in Google Sheets. |
+| 📧 Email Notifications | Sends structured HTML incident reports through Gmail. |
+
+## 🏗️ Workflow Architecture
+
+### Restaurant Intelligence & Automation Workflow
+
+The n8n canvas brings together the daily sales reporting and AI-assisted error-monitoring processes.
+
+**Daily Sales Intelligence**
+- Retrieves and processes sales data.
+- Calculates business KPIs and weekly performance.
+- Generates AI-powered management insights.
+- Creates and delivers PDF reports through Telegram.
+- Updates the daily KPI records.
+
+**AI Error Monitoring**
+- Captures failed workflow executions.
+- Analyses execution details using Google Gemini.
+- Classifies incidents by severity.
+- Generates recommended corrective and preventive actions.
+- Records incidents in Google Sheets.
+- Sends HTML incident reports through Gmail.
+
+<p align="center">
+  <img src="screenshots/workflow-overview.png" alt="Complete n8n Workflow Architecture" width="100%" />
+</p>
+
+## 🧮 Metrics & Analysis
+
+The sales automation calculates and tracks:
+
+- Total daily revenue
+- Total sales records
+- Total quantity sold
+- Top three best-selling products
+- Previous week's revenue
+- Revenue percentage change
+- Weekly performance status
+
+### Performance Detection Rules
+
+| Revenue Change | Interpretation |
+|---|---|
+| Greater than +20% | Positive growth |
+| Between -15% and +20% | Generally normal performance |
+| Below -15% | Significant performance concern |
+| No sales records | Immediate performance flag |
+| Missing comparison data | Comparison marked unavailable |
+
+These thresholds provide consistent indicators for evaluating daily restaurant performance.
+
+## 🚨 AI Error Monitoring & Incident Management
+
+The error-monitoring process uses n8n's Error Trigger and Google Gemini to investigate failed executions and generate structured incident reports.
+
+### Incident Analysis
+
+| Diagnostic Area | Information Analysed |
+|---|---|
+| Failed Workflow | Workflow name and ID |
+| Failed Node | Node responsible for the failure |
+| Technical Evidence | Execution details, error messages, and stack traces |
+| Root Cause | Probable reason for the failure |
+| Severity | Critical, High, Medium, or Low |
+| Confidence | AI-assigned confidence score |
+| Corrective Actions | Recommended troubleshooting steps |
+| Prevention | Recommendations to reduce future failures |
+
+### Google Sheets — Error Incident Log
+
+The incident log maintains a structured record of workflow failures, AI diagnosis, email notifications, and resolution tracking.
+
+| Category | Logged Fields |
+|---|---|
+| Incident Details | Timestamp, Workflow Name, Workflow ID, Execution ID, Execution Mode, Execution URL, Failed Node |
+| Technical Evidence | Error Message, Stack Trace |
+| AI Diagnosis | Severity, Failure Category, Incident Summary, Probable Root Cause, Confidence Score |
+| Recommendations | Recommended Actions, Preventive Recommendations |
+| Review Tracking | Human Review Required, Missing Information |
+| Email Tracking | Gmail Status, Email Recipient |
+| Resolution Tracking | Resolution Status, Resolution Notes, Resolved At |
+
+The incident log provides a centralized record for reviewing failures, tracking corrective actions, and monitoring incident resolution.
+
+## 🧰 Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| **n8n** | Workflow automation and orchestration |
+| **Google Gemini** | AI-powered sales analysis and error diagnosis |
+| **Google Sheets** | Sales data, KPI storage, and incident logging |
+| **Telegram Bot API** | Automated PDF report delivery |
+| **JavaScript** | Data processing, calculations, and PDF generation |
+| **Gmail** | Automated HTML incident notifications |
+| **PDF** | Daily management report format |
+
+## 📁 Repository Structure
+
+```text
+restaurant-sales-automation/
+│
+├── workflows/
+│   └── restaurant-sales-intelligence-automation.json
+│
+├── screenshots/
+│   └── workflow-overview.png
+│
+├── sample-data/
+│
+├── sample-reports/
+│   └── daily-sales-report.pdf
+│
+├── LICENSE
+│
+└── README.md
+```
+
+## 📄 Sample PDF Report
+
+The generated PDF report provides restaurant management with a structured overview of daily performance.
+
+It includes:
+
+- Daily revenue overview
+- Total sales record count
+- Weekly revenue comparison
+- Top three best-selling products
+- AI-generated daily sales summary
+- Performance alerts
+- Management recommendations
+
+**[View Sample Daily Sales Report](sample-reports/)**
+
+## ⚙️ Setup & Installation
+
+### Prerequisites
+
+Before importing the workflow, make sure you have:
+
+- An active n8n instance (self-hosted or cloud).
+- A Google account with access to Google Sheets.
+- A Google Gemini API key.
+- A Telegram bot created through BotFather.
+- A Gmail account with OAuth access configured in n8n.
+
+### Step 1 — Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/restaurant-sales-automation.git
+
+cd restaurant-sales-automation
+```
+
+### Step 2 — Import the Workflow
+
+1. Open your n8n instance.
+2. Navigate to **Workflows**.
+3. Select **Import from File**.
+4. Choose the workflow JSON file.
+5. Save the imported workflow.
+
+### Step 3 — Configure Credentials
+
+Reconnect the required credentials inside n8n:
+
+- Google Sheets OAuth2
+- Google Gemini API
+- Telegram API
+- Gmail OAuth2
+
+Configure the credentials in your own n8n instance before executing the automation.
+
+### Step 4 — Configure Google Sheets
+
+Prepare the required Google Sheets tabs.
+
+**Sales Data**
+
+| Date | Item | Category | Quantity | Price |
+|---|---|---|---:|---:|
+| 2026-11-01 | Burger | Main Course | 2 | 150 |
+| 2026-11-01 | Coffee | Beverage | 1 | 80 |
+
+**Daily KPIs**
+
+| Report Date | Total Revenue | Total Sales Records | Total Quantity Sold | Top Item | Top Item Quantity | Revenue Change | Previous Week Revenue | Performance |
+|---|---:|---:|---:|---|---:|---:|---:|---|
+| | | | | | | | | |
+
+**Error Log**
+
+Create an `Error Log` sheet with the incident-tracking columns described in the AI Error Monitoring section.
+
+Ensure the column names match the Google Sheets node mappings.
+
+### Step 5 — Configure Telegram & Gmail
+
+**Telegram**
+- Create a Telegram bot using BotFather.
+- Connect its API credentials in n8n.
+- Configure the destination chat ID.
+- Ensure the bot has permission to send messages to the destination.
+
+**Gmail**
+- Configure Gmail OAuth2 credentials.
+- Set the incident notification recipient.
+- Verify that the account can send HTML email messages.
+
+### Step 6 — Test the Automation
+
+1. Execute the workflow manually.
+2. Verify that sales records are retrieved correctly.
+3. Check the calculated business metrics.
+4. Verify the AI-generated sales analysis.
+5. Confirm that the PDF arrives through Telegram.
+6. Check that the Daily KPIs sheet receives a new row.
+7. Verify incident logging and Gmail notifications using a test execution failure.
+
+### Step 7 — Activate Automation
+
+Once configuration and testing are complete, activate the scheduled automation.
+
+The daily sales reporting process is configured to run at **11:06 AM**, based on the timezone configured in the n8n instance.
+
+## 🔐 Security Considerations
+
+Before publishing or sharing this repository:
+
+- Remove API keys and access tokens.
+- Never publish Telegram bot tokens.
+- Remove private chat IDs and email addresses.
+- Review exported workflow JSON for sensitive configuration.
+- Do not commit `.env` files or credentials.
+- Use n8n's credential manager for authentication.
+- Restrict access to sales data and incident reports.
+
+**Important:** Always review and sanitize exported n8n workflow JSON files before making the repository public.
+
+## 🚀 Future Improvements
+
+Potential enhancements include:
+
+- Interactive sales dashboards.
+- Monthly and weekly performance reports.
+- Inventory and stock-level monitoring.
+- Profit margin and cost analysis.
+- Automated low-stock alerts.
+- Multi-branch restaurant reporting.
+- WhatsApp report delivery.
+- Historical sales trend analysis.
+
+## 👨‍💻 Author
+
+<p align="center">
+  <strong>Allen Aji</strong>
+  <br/>
+  <sub>Interested in workflow automation, AI agents, business intelligence, and practical AI-powered business solutions.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AllenGit05">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://linkedin.com/in/allensamaji">LinkedIn</a>
+</p>
+
+---
+
+## 📜 License
+
+This project is available under the **MIT License**. You may use, modify, and distribute it in accordance with the license terms.
+
+---
+
+<p align="center">
+  <strong>Built with n8n + Google Gemini + Google Sheets</strong>
+  <br/>
+  <sub>Turning restaurant sales data into actionable business insights.</sub>
+</p>
